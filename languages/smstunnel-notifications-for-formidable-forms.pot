@@ -1,0 +1,138 @@
+# Copyright (C) 2026 SMSTunnel.io
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SMSTunnel Notifications for Formidable Forms 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/smstunnel-notifications-for-formidable-forms\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-04-06T18:45:47+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: smstunnel-notifications-for-formidable-forms\n"
+
+#. Plugin Name of the plugin
+#: smstunnel-notifications-for-formidable-forms.php
+msgid "SMSTunnel Notifications for Formidable Forms"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: smstunnel-notifications-for-formidable-forms.php
+msgid "https://smstunnel.io/integrations/formidable-forms"
+msgstr ""
+
+#. Description of the plugin
+#: smstunnel-notifications-for-formidable-forms.php
+msgid "Send SMS notifications via SMSTunnel when Formidable Forms are submitted. Adds SMS actions to Formidable Forms."
+msgstr ""
+
+#. Author of the plugin
+#: smstunnel-notifications-for-formidable-forms.php
+msgid "SMSTunnel.io"
+msgstr ""
+
+#. Author URI of the plugin
+#: smstunnel-notifications-for-formidable-forms.php
+msgid "https://smstunnel.io"
+msgstr ""
+
+#: includes/class-sms-action.php:27
+msgid "SMSTunnel SMS"
+msgstr ""
+
+#: includes/class-sms-action.php:36
+msgid ""
+"New form submission:\n"
+"[default-message]"
+msgstr ""
+
+#: includes/class-sms-action.php:51
+msgid "Recipient Phone Number(s)"
+msgstr ""
+
+#: includes/class-sms-action.php:58
+msgid "Enter phone number(s) in international format. Separate multiple numbers with commas. You can use shortcodes like [25] (field ID)."
+msgstr ""
+
+#: includes/class-sms-action.php:64
+msgid "Message Body"
+msgstr ""
+
+#: includes/class-sms-action.php:69
+msgid "Use shortcodes to include form data. [default-message] shows all fields. Use [25] for specific field by ID. Maximum 1600 characters."
+msgstr ""
+
+#: includes/class-sms-action.php:74
+msgid "Available shortcodes:"
+msgstr ""
+
+#: includes/class-sms-action.php:75
+msgid "All submitted field values"
+msgstr ""
+
+#: includes/class-sms-action.php:76
+msgid "Value of field with that ID"
+msgstr ""
+
+#: includes/class-sms-action.php:77
+msgid "Website name"
+msgstr ""
+
+#: includes/class-sms-action.php:78
+msgid "Website URL"
+msgstr ""
+
+#: includes/class-sms-action.php:79
+msgid "Admin email"
+msgstr ""
+
+#: includes/class-sms-action.php:81
+msgid "Form fields:"
+msgstr ""
+
+#: includes/class-sms-action.php:192
+msgid "SMSTunnel SMS (2) Autoresponder"
+msgstr ""
+
+#: includes/class-sms-action.php:201
+msgid ""
+"Thank you for contacting us!\n"
+"We have received your message and will get back to you soon."
+msgstr ""
+
+#: includes/class-sms-action.php:215
+msgid "SMS (2) is used to send a confirmation message to the form submitter."
+msgstr ""
+
+#: includes/class-sms-action.php:220
+msgid "Recipient Phone Number"
+msgstr ""
+
+#: includes/class-sms-action.php:227
+msgid "Use a shortcode like [25] to get the phone number from a form field (where 25 is your phone field ID)."
+msgstr ""
+
+#: includes/class-sms-action.php:233
+msgid "Confirmation Message"
+msgstr ""
+
+#: includes/class-sms-action.php:238
+msgid "Confirmation message sent to the form submitter. Maximum 1600 characters."
+msgstr ""
+
+#: includes/class-sms-action.php:244
+msgid "Phone fields in this form:"
+msgstr ""
+
+#: smstunnel-notifications-for-formidable-forms.php:88
+msgid "<strong>SMSTunnel Notifications for Formidable Forms</strong> requires <strong>Formidable Forms</strong> to be installed and activated."
+msgstr ""
+
+#. translators: %s: URL to SMSTunnel plugin page
+#: smstunnel-notifications-for-formidable-forms.php:100
+#, php-format
+msgid "<strong>SMSTunnel Notifications for Formidable Forms</strong>: The SMSTunnel plugin is not active. SMS notifications will not be sent until you install and configure the <a href=\"%s\" target=\"_blank\">SMSTunnel</a> plugin."
+msgstr ""
